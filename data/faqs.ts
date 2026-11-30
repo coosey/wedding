@@ -17,7 +17,7 @@ export const FAQS = [
   {
     title: "What time should I arrive?",
     description:
-      "The ceremony begins at 4:30PM. We recommend arriving at least 30 minutes before the ceremony begins to allow time for parking and seating.",
+      "The ceremony begins at 4:30 PM. We recommend arriving at least 30 minutes before the ceremony begins to allow time for parking and seating.",
   },
   {
     title: "Is there parking for the ceremony and reception?",
@@ -27,7 +27,7 @@ export const FAQS = [
   {
     title: "Can I leave my car at the venue overnight?",
     description:
-      "Yes! Monserate Winery allows you to leave your car overnight if you need to, however it must be picked up from the venue by 11:00AM the following day (August 14).",
+      "Yes! Monserate Winery allows you to leave your car overnight if you need to, however it must be picked up from the venue by 11:00 AM the following day (August 14).",
   },
   {
     title: "Will the ceremony / reception be indoors or outdoors?",
