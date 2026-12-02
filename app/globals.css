@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: var(--font-cormorant-garamond);
+  --font-display: var(--font-instrument-serif);
   --font-script: var(--font-corinthia);
-  --font-body: var(--font-montserrat);
+  --font-body: var(--font-dm-sans);
 
   --animate-marquee: marquee 48s linear infinite;
 
@@ -19,6 +19,8 @@
 
 :root {
   color-scheme: light;
+  --font-display: var(--font-instrument-serif);
+  --font-body: var(--font-dm-sans);
 }
 
 html,
@@ -29,5 +31,16 @@ body {
 body {
   background: linear-gradient(180deg, #fafaf9 0%, #f8f5ef 100%);
   color: #1c1917;
-  font-family: var(--font-body), system-ui, sans-serif;
+  font-family: var(--font-body), sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display), serif;
+}
+
+.font-display-italic {
+  font-family: var(--font-display), serif;
+  font-style: italic;
 }
