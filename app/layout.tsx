@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import {
-  Corinthia,
   Cormorant_Garamond,
   DM_Sans,
   Instrument_Serif,
@@ -12,12 +11,6 @@ const cormorantGaramond = Cormorant_Garamond({
   subsets: ["latin"],
   weight: ["300", "400", "500", "600"],
   variable: "--font-cormorant-garamond",
-});
-
-const corinthia = Corinthia({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  variable: "--font-corinthia",
 });
 
 const montserrat = Montserrat({
@@ -53,7 +46,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${cormorantGaramond.variable} ${corinthia.variable} ${montserrat.variable} ${instrumentSerif.variable} ${dmSans.variable}`}
+      className={`${cormorantGaramond.variable} ${montserrat.variable} ${instrumentSerif.variable} ${dmSans.variable}`}
     >
       <body>{children}</body>
     </html>

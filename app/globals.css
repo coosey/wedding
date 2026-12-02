@@ -2,7 +2,6 @@
 
 @theme {
   --font-display: var(--font-instrument-serif);
-  --font-script: var(--font-corinthia);
   --font-body: var(--font-dm-sans);
 
   --animate-marquee: marquee 48s linear infinite;

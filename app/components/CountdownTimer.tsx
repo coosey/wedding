@@ -58,7 +58,7 @@ export function CountdownTimer() {
 
   return (
     <div
-      className="flex items-start justify-center gap-2 sm:gap-5"
+      className="flex font-display-italic items-start justify-center gap-2 sm:gap-5"
       aria-label="Countdown to the wedding"
       role="timer"
     >
