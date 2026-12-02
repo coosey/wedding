@@ -37,7 +37,7 @@ export function Avatar({
           className="object-cover"
         />
       ) : (
-        <span className="font-display absolute inset-0 flex items-center justify-center font-semibold text-stone-500">
+        <span className="absolute inset-0 flex items-center justify-center font-semibold text-stone-500">
           {getInitials(name)}
         </span>
       )}

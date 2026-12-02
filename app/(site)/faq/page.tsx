@@ -6,7 +6,7 @@ export default function FaqPage() {
   return (
     <>
       <section className="flex flex-col items-center mx-auto max-w-3xl space-y-6">
-        <h1 className="text-center font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+        <h1 className="text-center text-3xl font-semibold tracking-tight sm:text-4xl">
           FREQUENTLY ASKED QUESTIONS
         </h1>
       </section>

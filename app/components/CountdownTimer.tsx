@@ -50,7 +50,7 @@ export function CountdownTimer() {
 
   if (isPast) {
     return (
-      <p className="font-display text-2xl tracking-[0.15em] text-stone-900 sm:text-3xl">
+      <p className="text-2xl tracking-[0.15em] text-stone-900 sm:text-3xl">
         We&apos;re married!
       </p>
     );
@@ -67,13 +67,13 @@ export function CountdownTimer() {
           {i > 0 && (
             <span
               aria-hidden="true"
-              className="font-display text-4xl leading-none font-light text-stone-300 sm:text-7xl"
+              className="text-4xl leading-none font-light text-stone-300 sm:text-7xl"
             >
               :
             </span>
           )}
           <div className="flex flex-col items-center gap-2 sm:gap-3">
-            <span className="font-display text-5xl leading-none font-light tabular-nums text-stone-900 sm:text-7xl">
+            <span className="text-5xl leading-none font-light tabular-nums text-stone-900 sm:text-7xl">
               {String(display[key]).padStart(2, "0")}
             </span>
             <span className="text-[0.65rem] tracking-[0.25em] text-stone-500 uppercase sm:text-xs">

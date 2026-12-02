@@ -4,7 +4,7 @@ export default function TravelPage() {
   return (
     <div className="space-y-12 sm:space-y-16">
       <section className="mx-auto max-w-3xl space-y-4 text-center">
-        <h1 className="font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+        <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">
           TRAVEL
         </h1>
         <p className="text-base leading-7 text-stone-700 sm:text-lg">

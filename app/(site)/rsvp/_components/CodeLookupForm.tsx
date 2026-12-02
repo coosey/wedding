@@ -13,7 +13,7 @@ export default function CodeLookupForm({
 }: CodeLookupFormProps) {
   return (
     <main className="text-center mx-auto max-w-3xl space-y-6">
-      <h1 className="font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+      <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">
         RSVP
       </h1>
       <div>

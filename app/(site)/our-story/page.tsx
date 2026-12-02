@@ -1,7 +1,7 @@
 export default function OurStoryPage() {
   return (
-    <section className="text-center font-display mx-auto max-w-3xl space-y-6">
-      <h1 className="font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+    <section className="text-center mx-auto max-w-3xl space-y-6">
+      <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">
         OUR STORY
       </h1>
       <p className="text-base leading-7 text-stone-700 sm:text-lg">

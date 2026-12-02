@@ -1,10 +1,10 @@
 export default function RegistryPage() {
   return (
     <section className="text-center mx-auto max-w-3xl space-y-6">
-      <h1 className="font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+      <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">
         OUR REGISTRY
       </h1>
-      <p className="text-lg font-display leading-7 text-stone-700">
+      <p className="text-lg leading-7 text-stone-700">
         With Love and Gratitude
       </p>
       <p className="text-base leading-7 text-stone-700 sm:text-lg">

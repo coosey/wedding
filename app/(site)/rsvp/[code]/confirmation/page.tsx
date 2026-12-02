@@ -18,7 +18,7 @@ export default async function RsvpConfirmationPage({ params }: RSVPPageProps) {
   return (
     <main className="mx-auto max-w-3xl space-y-8 text-center">
       <header className="space-y-3">
-        <h1 className="font-display text-3xl font-semibold tracking-tight text-stone-900 sm:text-4xl">
+        <h1 className="text-3xl font-semibold tracking-tight text-stone-900 sm:text-4xl">
           Thank you, {invitation.nameOnInvite}!
         </h1>
         <p className="text-sm leading-7 text-stone-700 sm:text-base">

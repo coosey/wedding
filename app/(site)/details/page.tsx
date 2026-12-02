@@ -21,7 +21,7 @@ export default function DetailsPage() {
   return (
     <div className="space-y-10 sm:space-y-16 lg:space-y-24">
       <section className="text-center mx-auto max-w-3xl space-y-4 sm:space-y-6">
-        <h1 className="font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+        <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">
           THE DETAILS
         </h1>
         <div className="space-y-3 sm:space-y-4">
@@ -50,7 +50,7 @@ export default function DetailsPage() {
         <CountdownTimer />
       </section>
       <section className="text-center mx-auto max-w-3xl space-y-4 sm:space-y-6">
-        <h2 className="font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+        <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">
           Schedule of Events
         </h2>
         <div className="grid gap-4 pt-8 sm:gap-6 sm:pt-12 lg:grid-cols-3">

@@ -106,7 +106,7 @@ export default function RsvpForm({ invitation }: RsvpFormProps) {
   return (
     <main className="mx-auto max-w-3xl space-y-8">
       <header className="space-y-3 text-center">
-        <h1 className="font-display text-3xl font-semibold tracking-tight text-stone-900 sm:text-4xl">
+        <h1 className="text-3xl font-semibold tracking-tight text-stone-900 sm:text-4xl">
           Welcome, {invitation.nameOnInvite}
         </h1>
         <p className="text-sm leading-7 text-stone-700 sm:text-base">
