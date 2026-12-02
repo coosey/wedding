@@ -36,21 +36,27 @@ export const BRIDESMAIDS: WeddingParty[] = [
 // TODO: add groomsmen
 export const GROOMSMEN: WeddingParty[] = [
   {
-    name: "Michael Ho",
-  },
-  {
     name: "Dominic Ragon",
   },
   {
-    name: "Rembrandt Victa",
+    name: "Michael Ho",
+  },
+  {
+    name: "Dat Do",
   },
   {
     name: "Eric Kim",
   },
   {
+    name: "Harold Yu",
+  },
+  {
+    name: "Rembrandt Victa",
+  },
+  {
     name: "Tyler Nguyen",
   },
   {
-    name: "Harold Yu",
+    name: "Mark kerr",
   },
 ];
