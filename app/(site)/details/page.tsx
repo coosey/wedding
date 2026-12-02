@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { Card, CountdownTimer, Rsvp } from "../../components";
+import { Card, Rsvp } from "../../components";
 
 const DETAILS = [
   {
@@ -47,7 +47,6 @@ export default function DetailsPage() {
             height="1638"
           />
         </div>
-        <CountdownTimer />
       </section>
       <section className="text-center mx-auto max-w-3xl space-y-4 sm:space-y-6">
         <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">
