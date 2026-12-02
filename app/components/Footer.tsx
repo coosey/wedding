@@ -3,7 +3,14 @@ import Image from "next/image";
 export function Footer() {
   return (
     <footer className="mx-auto mt-16 flex max-w-3xl flex-col items-center gap-3 pt-8 pb-12 text-sm leading-7 text-stone-700 sm:mt-20 sm:pt-10">
-      <p className="font-display text-3xl font-semibold">C&amp;M</p>
+      <Image
+        src="/images/initials.png"
+        alt="C&M"
+        width={72}
+        height={72}
+        priority
+        className="w-auto h-12"
+      />
       <Image
         src="/svg/wedding-divider.svg"
         alt="divider"
