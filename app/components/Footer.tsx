@@ -9,7 +9,6 @@ export function Footer() {
         width={72}
         height={72}
         priority
-        className="w-auto h-12"
       />
       <Image
         src="/svg/wedding-divider.svg"
